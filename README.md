@@ -5,5 +5,7 @@
 
 ## Documentación
 
+<!-- Incluir diagramas y adjuntar al repositorio, en una carpeta src, el flujo que crearon -->
+
 
 ## Conclusiones
